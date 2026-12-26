@@ -1,0 +1,13 @@
+.draw-img { width: 100%; max-width: 520px; display: block; margin: 8px auto 26px;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.big-cta { display: block; text-align: center; background: var(--teal); color: #fff;
+  font-weight: 700; text-decoration: none; padding: 16px 20px; border-radius: 12px; margin: 26px 0 6px; }
+.big-cta:hover { background: #0b5f53; }
+.cta-note-dark { display: block; text-align: center; font-size: .9rem; color: var(--muted); }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); margin-top: 22px; }
+.grid a { display: block; text-decoration: none; color: var(--ink); font-size: .93rem; }
+.grid img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff;
+  border: 1px solid var(--line); border-radius: 12px; display: block; margin-bottom: 6px; }
+.langs { font-size: .9rem; margin-top: 4px; }
+.langs a { margin-inline-end: 10px; }
+[dir=rtl] ul, [dir=rtl] ol { padding-left: 0; padding-right: 24px; }
